@@ -1,0 +1,212 @@
+[
+  {
+    "title": "Your Data Is Leaving the Building",
+    "description": "A practical guide to AI privacy for regulated industries: how cloud AI leaks happen, why they are fatal in HIPAA/legal/finance, and how to plug the hole.",
+    "tag": "PRIVACY & COMPLIANCE",
+    "file": "/papers/Your_Data_Is_Leaving_The_Building.html",
+    "gated": false,
+    "date": "Apr 2025",
+    "readTime": "11 min",
+    "topic": "Business"
+  },
+  {
+    "title": "Do You Actually Need a Cloud API?",
+    "description": "A 100-task, multi-architecture benchmark at 99% statistical confidence: four separate local models reach parity with Gemini 3.0 Flash at $0/call, and our merged specialist model is the only one in the entire field to score perfectly on direct tool routing.",
+    "tag": "DEPLOYMENT ECONOMICS",
+    "file": "/papers/Local_vs_Cloud_Tool_Calling.html",
+    "gated": false,
+    "date": "May 2026",
+    "readTime": "12 min",
+    "topic": "Deployment"
+  },
+  {
+    "title": "Build vs. Buy: An Honest Guide to Enterprise AI",
+    "description": "When off-the-shelf tools work, when they don’t, and a practical decision framework for the build-or-buy question.",
+    "tag": "STRATEGY",
+    "file": "/papers/Build_vs_Buy_Enterprise_AI.html",
+    "gated": false,
+    "date": "Apr 2025",
+    "readTime": "9 min",
+    "topic": "Business"
+  },
+  {
+    "title": "Beyond Top-1 Accuracy",
+    "description": "The leaderboard says your model is ready. Your customers will tell you otherwise. A methodology for measuring production reliability: stability under paraphrase, canon resistance, conditional-apology blind spots. Named-model recommendations and deploy-blockers across 8 small language models.",
+    "tag": "PRODUCTION RELIABILITY",
+    "file": "/papers/Beyond_Top1_Accuracy_LLM_Production_Reliability.html",
+    "gated": false,
+    "date": "May 2026",
+    "readTime": "14 min",
+    "topic": "Evaluation"
+  },
+  {
+    "title": "Local Vision AI: The Accuracy and Cost Case",
+    "description": "A local 7B vision model outperforms Gemini Flash by 7–10 points on the task that matters, with $1,500–$30,000/month in savings depending on pipeline design. Plus the 9-point penalty from bundled prompts and the 30-point left/right phrasing asymmetry no production team accounts for.",
+    "tag": "APPLIED RESEARCH",
+    "file": "/papers/Decomposed_Prompting_Vision_Pipelines.html",
+    "gated": false,
+    "date": "May 2026",
+    "readTime": "15 min",
+    "topic": "Deployment"
+  },
+  {
+    "title": "Picking the Right Small Model for Empathy-Adjacent Production",
+    "description": "Standard benchmarks will lead you to the wrong model for any customer-facing AI. Eight small open-weights models tested on 60 ranked-choice scenarios designed to surface two failure modes invisible on standard evals: decision instability under prompt reformulation, and cultural canon contamination from sitcom training data.",
+    "tag": "CX RELIABILITY",
+    "file": "/papers/Picking_Small_Model_Empathy_Adjacent.html",
+    "gated": true,
+    "date": "May 2026",
+    "readTime": "17 min",
+    "topic": "Evaluation"
+  },
+  {
+    "title": "The Self-Learning Enterprise",
+    "description": "How AI systems that improve from every human interaction are replacing static tools, and the three conditions that determine if your business is ready.",
+    "tag": "ARCHITECTURE",
+    "file": "/papers/The_Self_Learning_Enterprise.html",
+    "gated": true,
+    "date": "Apr 2025",
+    "readTime": "8 min",
+    "topic": "Architecture"
+  },
+  {
+    "title": "When a Smaller Model Wins",
+    "description": "Under the right conditions, a purpose-built specialist outperforms a model 3x its size. Evidence for why domain specialization beats raw scale.",
+    "tag": "APPLIED RESEARCH",
+    "file": "/papers/Specialization_vs_Generalization.html",
+    "gated": true,
+    "date": "Apr 2025",
+    "readTime": "14 min",
+    "topic": "Deployment"
+  },
+  {
+    "title": "The New Intelligence",
+    "description": "A plain-English guide to how AI actually works, why most companies are using the wrong tool for the job, and how to think clearly about where it is all going.",
+    "tag": "EXECUTIVE BRIEF",
+    "file": "/papers/The_New_Intelligence.html",
+    "gated": false,
+    "date": "Apr 2025",
+    "readTime": "14 min",
+    "topic": "Business"
+  },
+  {
+    "title": "Harness Configuration Is the Hidden Variable",
+    "description": "We fixed the benchmark harness configuration (the model and hardware untouched) and Qwen3.6's HumanEval score moved by 45.7 points. Two related failure modes documented: verbose-thinking truncation and permission-prompt sensitivity, with a 30-hour case study and 6-model permission-prompt sweep.",
+    "tag": "BENCHMARK INTEGRITY",
+    "file": "/papers/Harness_Configuration_Hidden_Variable.html",
+    "gated": false,
+    "date": "May 2026",
+    "readTime": "16 min",
+    "topic": "Evaluation"
+  },
+  {
+    "title": "Free Lunch at 8B, Free Loss at 14B",
+    "description": "The same recipe adds 3.5 points at 8B and costs 9.9 points at 14B: a complete inversion in capability ROI across host model scale. An empirical cross-scale study of targeted layer modifications on small language models. Includes a methodology caveat on the graft+prune confound at 14B.",
+    "tag": "CAPABILITY ROI",
+    "file": "/papers/Free_Lunch_at_8B_Free_Loss_at_14B.html",
+    "gated": false,
+    "date": "May 2026",
+    "readTime": "14 min",
+    "topic": "Architecture"
+  },
+  {
+    "title": "The Fireside Chimera Beats Both Parents",
+    "description": "A narrow but mechanistically real demonstration that trained capability can be transferred between models via surgical layer grafts. The EXP6 chimera exceeds both parents on MMLU, 500Q, and GSM8K under matched clean-harness conditions. The deltas are modest. The principle is general.",
+    "tag": "CAPABILITY COMPOSITION",
+    "file": "/papers/Chimera_Beats_Both_Parents.html",
+    "gated": false,
+    "date": "May 2026",
+    "readTime": "11 min",
+    "topic": "Architecture"
+  },
+  {
+    "title": "Where the Chimera Actually Wins",
+    "description": "A per-question discriminative analysis of GSM8K shows where the EXP6 chimera advantage lives, and where it does not. The win zone concentrates sharply on multi-step money and percentage problems where the host model truncates calculation partway through.",
+    "tag": "SURGICAL MECHANISM",
+    "file": "/papers/Where_the_Chimera_Actually_Wins.html",
+    "gated": false,
+    "date": "May 2026",
+    "readTime": "12 min",
+    "topic": "Architecture"
+  },
+  {
+    "title": "A 3GB Model That Beats Your 14B Workstation AI",
+    "description": "A 2-billion-effective-parameter Per-Layer Embeddings model (gemma-4-E2B) beats 14B vanilla dense models on multi-step bash workflows at one-third the VRAM. Capability-per-VRAM is dramatically non-monotonic. With honest scoping: E2B is narrow, sits well below 8B baselines on knowledge benchmarks.",
+    "tag": "DEPLOYMENT ARCHITECTURE",
+    "file": "/papers/Per_Layer_Embeddings_Punch_Above_Weight.html",
+    "gated": false,
+    "date": "May 2026",
+    "readTime": "13 min",
+    "topic": "Deployment"
+  },
+  {
+    "title": "16 Points Separate the Wrong Architecture From the Right One",
+    "description": "Five small language models, four benchmarks, three replicate runs. At matched per-token compute, MoE and dense+PLE tie on single-question benchmarks; on multi-step bash workflows the matched-compute pair shows a 16.3pt first-try gap at 4σ confidence. Architecture choice depends on compute tier, not architecture family in the abstract.",
+    "tag": "ARCHITECTURE COMPARISON",
+    "file": "/papers/When_MoE_Wins_When_Dense_PLE_Wins.html",
+    "gated": false,
+    "date": "May 2026",
+    "readTime": "15 min",
+    "topic": "Architecture"
+  },
+  {
+    "title": "Why You Can't Shrink Gemma 4 or Qwen 3 the Easy Way",
+    "description": "A negative result on cosine-merge surgery: experts in modern 128-expert top-8 MoE models (Gemma-4-26B, Qwen3-30B) are essentially orthogonal. Maximum pairwise cosine 0.053 and 0.010 respectively. No clusters form at any threshold ≥ 0.10. Weight-level approaches don't work on this architecture family; functional approaches remain viable.",
+    "tag": "ARCHITECTURE RESEARCH",
+    "file": "/papers/MoE_Experts_Orthogonal.html",
+    "gated": false,
+    "date": "May 2026",
+    "readTime": "11 min",
+    "topic": "Architecture"
+  },
+  {
+    "title": "HTTP Timeouts as Silent Sabotage",
+    "description": "How a single fixed timeout in an inference benchmark can suppress large-model scores by 5–15 percentage points, and why this single configuration choice quietly distorts most public leaderboards.",
+    "tag": "BENCHMARKING METHODS",
+    "file": "/papers/HTTP_Timeouts_Silent_Sabotage.html",
+    "gated": false,
+    "date": "Apr 2026",
+    "readTime": "8 min",
+    "topic": "Evaluation"
+  },
+  {
+    "title": "Letter-Shuffle: A Contamination Probe",
+    "description": "A cheap, repeatable test for detecting whether a model is reasoning through a benchmark or pattern-matching memorized answers. Of 25 models tested, 7 showed clear contamination signatures.",
+    "tag": "EVAL METHODOLOGY",
+    "file": "/papers/Letter_Shuffle_Contamination_Probe.html",
+    "gated": false,
+    "date": "Apr 2026",
+    "readTime": "10 min",
+    "topic": "Evaluation"
+  },
+  {
+    "title": "GGUF Identity Verification",
+    "description": "We benchmarked three GGUF files with different names, ran experiments thinking we were testing novel architectures, and published results that were meaningless. SHA256 confirmed all three were identical. A practical guide to detecting silent duplicates and building model provenance into your benchmark pipeline.",
+    "tag": "SUPPLY CHAIN",
+    "file": "/papers/GGUF_Identity_Verification.html",
+    "gated": false,
+    "date": "May 2026",
+    "readTime": "9 min",
+    "topic": "Deployment"
+  },
+  {
+    "title": "Why Running the Same Benchmark Twice Gives You Different Numbers",
+    "description": "A four-level reproducibility hierarchy and a working harness for getting reproducible inference numbers across hardware, drivers, and binary versions, validated on a 3-node cluster running 25 models.",
+    "tag": "METHODOLOGY",
+    "file": "/papers/Reproducible_Local_LLM_Benchmarking.html",
+    "gated": false,
+    "date": "Apr 2026",
+    "readTime": "13 min",
+    "topic": "Evaluation"
+  },
+  {
+    "title": "Pruning Is Free at 5%",
+    "description": "Preliminary single-model observation: removing 5% of parameters from a 31B-parameter model produced no measurable accuracy loss across HumanEval, MMLU, and general knowledge benchmarks. Pending letter-shuffle contamination validation. To be superseded by the forthcoming Per-Graft Calibration Cost paper.",
+    "tag": "APPLIED RESEARCH · PRELIMINARY",
+    "file": "/papers/Pruning_Free_at_5_Percent.html",
+    "gated": false,
+    "date": "Apr 2026",
+    "readTime": "7 min",
+    "topic": "Architecture"
+  }
+]

@@ -1,239 +1,89 @@
-/* Fraunces needs the ital axis: every signature headline uses italic, and
-   without the real face browsers synthesize an oblique. */
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Manrope:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
-@import "tailwindcss";
+@import './home/style.css';
+@import './styles/projects.css';
+@import './styles/research.css';
 
-/* ─── Tailwind v4 Theme — Copper & Obsidian (locked) ─── */
-@theme {
-  --color-vanta: #0a0a0f;
-  --color-surface: #111116;
-  --color-surface-elevated: #1a1a22;
-  --color-border: #232330;
-  --color-border-subtle: #1a1a24;
-  --color-glass: rgba(255, 255, 255, 0.04);
-  --color-glass-border: rgba(255, 255, 255, 0.08);
-
-  /* Copper accent (semantic name 'indigo' kept for legacy class compatibility) */
-  --color-indigo: #C87533;
-  --color-indigo-dim: rgba(200, 117, 51, 0.15);
-  --color-indigo-glow: rgba(200, 117, 51, 0.4);
-  --color-cyan: #38BDF8;
-  --color-warning: #fb923c;
-  --color-danger: #f87171;
-  --color-success: #34d399;
-
-  --color-text-primary: #f0f0f5;
-  --color-text-secondary: #8888a0;
-  --color-text-muted: #7a7a8e;
-
-  --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-display: 'Fraunces', 'Manrope', Georgia, serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+:root {
+  --accent: #a63813;
+  --section: clamp(64px, 7.1vw, 115px);
+  --reading: clamp(17px, 1.34vw, 22px);
 }
-
-/* Display headlines — Fraunces variable serif, opsz tuned for large display */
-.font-display {
-  font-family: var(--font-display);
-  font-optical-sizing: auto;
-  font-variation-settings: "opsz" 144, "SOFT" 50;
-  letter-spacing: -0.035em;
+#main:focus { outline: 0 }
+#root > footer { border-top: 1px solid var(--rule) }
+#root:has(.closing) > footer { border: none }
+#root h1 { font-size: clamp(65px, 6.9vw, 116px); line-height: .99 }
+#root h2 { font-size: clamp(39px, 3.85vw, 65px); line-height: 1.055; letter-spacing: -.044em }
+#root .closing h2 { font-size: clamp(49px, 5.5vw, 94px) }
+.page-intro, .contact-intro {
+  display: grid;
+  grid-template-columns: 1.16fr 1fr;
+  gap: 4vw;
+  align-items: center;
+  padding: clamp(56px, 5.6vw, 91px) 0 clamp(39px, 4.1vw, 70px);
 }
-
-/* ─── Base ─── */
-html {
-  scroll-behavior: smooth;
-  color-scheme: dark;
+.page-intro h1 { margin-top: .12em }
+.lede, .prose, .empty {
+  color: var(--muted);
+  font-size: var(--reading);
+  letter-spacing: -.023em;
+  line-height: 1.55;
+  text-wrap: pretty;
 }
-
-body {
-  font-family: var(--font-sans);
-  background: var(--color-vanta);
-  color: var(--color-text-primary);
-  overflow-x: hidden;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+.page-intro .lede { font-size: clamp(19px, 1.59vw, 26px); line-height: 1.39; max-width: 26em }
+.prose p + p, .prose small { margin-top: 1.05em }
+.prose small, .study-chart small { display: block; font-size: .8em; line-height: 1.52 }
+.accent { color: var(--accent) }
+.accent:hover { color: #76250c }
+.inline-links { display: flex; flex-wrap: wrap; gap: 20px 30px; align-items: center; margin-top: 1.65em }
+.inline-links .link { gap: 8px; white-space: normal }
+.link:hover .lucide-arrow-right { transform: translateX(4px) }
+.micro { font: 500 12px/1.4 var(--mono); letter-spacing: .065em; text-transform: uppercase }
+.route-state { display: flex; flex-direction: column; gap: 20px; align-items: center; justify-content: center; text-align: center; min-height: 70svh }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
+input, select { color: inherit; font: inherit; letter-spacing: inherit; min-width: 0 }
+select { cursor: pointer }
+input:focus-visible, select:focus-visible { outline: 3px solid #1d7795; outline-offset: 3px }
+.method, .models-aside {
+  display: grid;
+  grid-template-columns: .82fr 1.18fr;
+  align-items: start;
+  gap: 6vw;
+  border-top: 1px solid var(--rule);
+  padding-block: var(--section);
 }
-
-/* ─── Premium Glassmorphism ─── */
-.glass {
-  /* Solid fallback for Samsung Internet < v14 where backdrop-filter is unsupported
-     (the element would be fully transparent without this). */
-  background: rgba(14, 14, 20, 0.82);
-  background: linear-gradient(
-    135deg,
-    rgba(255, 255, 255, 0.05) 0%,
-    rgba(255, 255, 255, 0.02) 100%
-  );
-  backdrop-filter: blur(20px) saturate(1.5);
-  -webkit-backdrop-filter: blur(20px) saturate(1.5);
-  border: 1px solid var(--color-glass-border);
-  box-shadow:
-    0 8px 32px rgba(0, 0, 0, 0.4),
-    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+.method h2, .models-aside h2 { margin-top: .38em; max-width: 10em }
+.method .prose { max-width: 37em }
+.about-intro { display: grid; grid-template-columns: 1.02fr 1fr; gap: 6vw; padding-block: var(--section); align-items: center }
+#root .about-intro h1 { font-size: clamp(62px, 6vw, 103px); margin: .35em 0 .26em; max-width: 9em }
+.about-intro .prose { max-width: 33em }
+.about-intro img { width: 100%; height: 100%; max-height: 760px; min-height: 0; display: block; object-fit: cover; border-radius: 4px }
+.about-intro .link, .contact-intro .link { margin-top: 1.6em }
+.contact-intro h1 { margin-top: .3em }
+.contact-intro .lede { max-width: 30em }
+.calendar { max-width: 1160px; margin: 0 auto var(--section); border-top: 1px solid var(--rule) }
+.calendar-heading, .calendar-heading span, .calendar-status { display: flex; align-items: center; gap: 12px }
+.calendar-heading { justify-content: space-between; padding-block: 24px; letter-spacing: -.025em; font-weight: 550; flex-wrap: wrap }
+.calendar-bed { position: relative; min-height: 250px }
+.calendar-status { position: absolute; inset: 0; flex-direction: column; justify-content: center; background: #f4f1e7; border-radius: 12px; color: var(--muted) }
+.calendar-mount { position: relative; width: 100% }
+.calendar-mount:empty { display: none }
+.calendar-mount iframe { display: block; width: 100%; border: 0 }
+@media(max-width: 1000px) {
+  #root h1 { font-size: clamp(58px,7.5vw,78px) }
+  .about-intro { gap: 4vw }
+  .about-intro img { max-height: 620px }
+  .page-intro .lede { font-size: 18px }
 }
-
-@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
-  .glass {
-    background: linear-gradient(
-      135deg,
-      rgba(255, 255, 255, 0.05) 0%,
-      rgba(255, 255, 255, 0.02) 100%
-    );
-  }
-}
-
-/* Navbar / overlay surface — dark and opaque enough that scrolling content
-   never fights the nav text, with blur as enhancement rather than load-bearing. */
-.glass-nav {
-  background: rgba(10, 10, 15, 0.85);
-  backdrop-filter: blur(20px) saturate(1.4);
-  -webkit-backdrop-filter: blur(20px) saturate(1.4);
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
-}
-
-.glass-elevated {
-  /* Solid fallback for Samsung Internet < v14 where backdrop-filter is unsupported. */
-  background: rgba(18, 18, 26, 0.92);
-  background: linear-gradient(
-    135deg,
-    rgba(255, 255, 255, 0.08) 0%,
-    rgba(255, 255, 255, 0.03) 100%
-  );
-  backdrop-filter: blur(30px) saturate(1.8);
-  -webkit-backdrop-filter: blur(30px) saturate(1.8);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  box-shadow:
-    0 16px 48px rgba(0, 0, 0, 0.6),
-    0 0 0 1px rgba(200, 117, 51, 0.05),
-    inset 0 1px 0 rgba(255, 255, 255, 0.08);
-}
-
-@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
-  .glass-elevated {
-    background: linear-gradient(
-      135deg,
-      rgba(255, 255, 255, 0.08) 0%,
-      rgba(255, 255, 255, 0.03) 100%
-    );
-  }
-}
-
-/* ─── Glow Effects (copper) ─── */
-.glow-indigo {
-  box-shadow:
-    0 0 15px rgba(200, 117, 51, 0.18),
-    0 0 45px rgba(200, 117, 51, 0.10),
-    0 0 80px rgba(200, 117, 51, 0.05);
-}
-
-.glow-indigo-strong {
-  box-shadow:
-    0 0 20px rgba(200, 117, 51, 0.32),
-    0 0 60px rgba(200, 117, 51, 0.16),
-    0 0 120px rgba(200, 117, 51, 0.08);
-}
-
-/* ─── Text Gradient (copper) ─── */
-.text-gradient {
-  background: linear-gradient(135deg, #ffffff 0%, #C87533 50%, #A85A20 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  /* Italic Fraunces glyphs overhang their layout box; without this the
-     background-clip crops the final letter. */
-  padding-right: 0.08em;
-  margin-right: -0.08em;
-}
-
-.text-gradient-warning {
-  background: linear-gradient(135deg, #fbbf24 0%, #f87171 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-/* ─── Ambient Glow Backgrounds ─── */
-.ambient-glow {
-  position: fixed;
-  width: 600px;
-  height: 600px;
-  border-radius: 50%;
-  filter: blur(120px);
-  opacity: 0.15;
-  pointer-events: none;
-  z-index: 0;
-}
-
-/* ─── Scrollbar ─── */
-::-webkit-scrollbar {
-  width: 6px;
-}
-::-webkit-scrollbar-track {
-  background: var(--color-vanta);
-}
-::-webkit-scrollbar-thumb {
-  background: var(--color-border);
-  border-radius: 3px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: var(--color-indigo);
-}
-
-/* ─── Selection ─── */
-::selection {
-  background: rgba(200, 117, 51, 0.3);
-  color: #fff;
-}
-
-
-/* ─── Keyboard focus ─── */
-*:focus {
-  outline: none;
-}
-*:focus-visible {
-  outline: 2px solid var(--color-indigo);
-  outline-offset: 2px;
-  border-radius: 4px;
-}
-
-/* ─── Skip-link helper ─── */
-.skip-link {
-  position: absolute;
-  top: -40px;
-  left: 1rem;
-  padding: 0.5rem 1rem;
-  background: var(--color-vanta);
-  color: var(--color-text-primary);
-  border: 1px solid var(--color-indigo);
-  border-radius: 6px;
-  font-family: var(--font-mono);
-  font-size: 12px;
-  z-index: 100;
-  transition: top 0.2s;
-}
-.skip-link:focus {
-  top: 1rem;
-}
-
-/* ─── Dynamic viewport height (Android Chrome / Samsung Internet URL-bar fix) ─── */
-/* Tailwind's min-h-screen outputs min-height: 100vh, which on Android Chrome
-   measures the viewport *including* the retracted URL bar, so content can be
-   hidden behind the shown bar on first load. 100dvh shrinks when the bar is
-   visible, keeping layout within the actual visible area. */
-@supports (min-height: 100dvh) {
-  .min-h-screen {
-    min-height: 100dvh;
-  }
-}
-
-/* ─── Reduced motion ─── */
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-  }
+@media(max-width: 800px) {
+  .page-intro, .contact-intro, .about-intro, .method, .models-aside { grid-template-columns: 1fr; gap: 22px }
+  .page-intro, .contact-intro { padding: 42px 0 34px; gap: 15px }
+  .page-intro .lede, .contact-intro .lede, .about-intro .prose { max-width: 36em }
+  #root .page-intro h1, #root .contact-intro h1 { font-size: clamp(49px, 10.6vw, 77px) }
+  .method h2, .models-aside h2 { max-width: none }
+  .about-intro { padding-top: 44px; gap: 35px }
+  #root .about-intro h1 { font-size: clamp(50px, 11vw, 75px) }
+  .about-intro img { aspect-ratio: 1.25; height: auto; max-height: none }
+  .contact-intro .link { margin-top: 1em }
+  .calendar-heading { font-size: 15px; padding-block: 18px }
+  .calendar-heading .link { font-size: 14px; gap: 5px }
+  #root .closing h2 { font-size: clamp(42px,10.1vw,64px) }
 }

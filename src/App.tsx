@@ -1,6 +1,5 @@
 import { Component, lazy, Suspense, type ReactNode } from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
-import { MotionConfig } from 'framer-motion';
 import { Layout } from './components/Layout';
 
 // Route-level code splitting — each page becomes its own chunk.
@@ -20,9 +19,7 @@ const HomeRedirect = () => {
 };
 
 const RouteFallback = () => (
-  <div className="min-h-[60vh] flex items-center justify-center">
-    <div className="font-mono text-[11px] tracking-widest text-text-muted uppercase animate-pulse">Loading…</div>
-  </div>
+  <div className="route-state" role="status">Loading…</div>
 );
 
 /**
@@ -50,13 +47,13 @@ class ChunkErrorBoundary extends Component<{ children: ReactNode }, { failed: bo
   render() {
     if (this.state.failed) {
       return (
-        <div className="min-h-[60vh] flex flex-col items-center justify-center gap-6 px-6 text-center">
-          <div className="font-mono text-[11px] tracking-widest text-text-muted uppercase">
+        <div className="route-state">
+          <div className="label">
             Something broke loading this page
           </div>
           <button
             onClick={() => window.location.reload()}
-            className="px-6 py-3 bg-indigo text-black font-semibold rounded-xl text-sm tracking-wide uppercase cursor-pointer"
+            className="pill"
           >
             Reload
           </button>
@@ -69,31 +66,29 @@ class ChunkErrorBoundary extends Component<{ children: ReactNode }, { failed: bo
 
 function App() {
   return (
-    <MotionConfig reducedMotion="user">
-      <BrowserRouter>
-        <Layout>
-          <ChunkErrorBoundary>
-            <Suspense fallback={<RouteFallback />}>
-              <Routes>
-                <Route path="/" element={<HomeRedirect />} />
-                <Route path="/services" element={<ServicesPage />} />
-                <Route path="/work" element={<WorkPage />} />
-                <Route path="/about" element={<AboutPage />} />
-                <Route path="/research" element={<ResearchPage />} />
-                <Route path="/contact" element={<ContactPage />} />
-                <Route path="/benchmarks" element={<BenchmarksPage />} />
-                {/* Legacy routes from the pre-studio site */}
-                <Route path="/solutions" element={<Navigate to="/services" replace />} />
-                <Route path="/calibration" element={<Navigate to="/services" replace />} />
-                <Route path="/security" element={<Navigate to="/services" replace />} />
-                <Route path="/foundry" element={<HomeRedirect />} />
-                <Route path="*" element={<NotFoundPage />} />
-              </Routes>
-            </Suspense>
-          </ChunkErrorBoundary>
-        </Layout>
-      </BrowserRouter>
-    </MotionConfig>
+    <BrowserRouter>
+      <Layout>
+        <ChunkErrorBoundary>
+          <Suspense fallback={<RouteFallback />}>
+            <Routes>
+              <Route path="/" element={<HomeRedirect />} />
+              <Route path="/services" element={<ServicesPage />} />
+              <Route path="/work" element={<WorkPage />} />
+              <Route path="/about" element={<AboutPage />} />
+              <Route path="/research" element={<ResearchPage />} />
+              <Route path="/contact" element={<ContactPage />} />
+              <Route path="/benchmarks" element={<BenchmarksPage />} />
+              {/* Legacy routes from the pre-studio site */}
+              <Route path="/solutions" element={<Navigate to="/services" replace />} />
+              <Route path="/calibration" element={<Navigate to="/services" replace />} />
+              <Route path="/security" element={<Navigate to="/services" replace />} />
+              <Route path="/foundry" element={<HomeRedirect />} />
+              <Route path="*" element={<NotFoundPage />} />
+            </Routes>
+          </Suspense>
+        </ChunkErrorBoundary>
+      </Layout>
+    </BrowserRouter>
   );
 }
 

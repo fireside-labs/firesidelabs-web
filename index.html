@@ -2,591 +2,166 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>Fireside Labs | Applied AI and data science</title>
+<meta name="description" content="Fireside Labs builds statistical models and AI systems for mid-sized businesses. Explore marketing mix modeling, demand forecasting, sales follow-up and more.">
+<link rel="license" href="/src/home/fonts/NOTICE.txt">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<meta name="theme-color" content="#0E0A08">
-<link rel="canonical" href="https://www.firesidelabs.ai">
-
-<title>Fireside Labs · AI That Pays Back</title>
-<meta name="description" content="Fireside Labs builds AI for operators and measures what it returns. Conversation intelligence, visual search and predictive models that pay back.">
-<meta name="robots" content="index, follow">
-
-<meta property="og:title" content="Fireside Labs · AI That Pays Back">
-<meta property="og:description" content="We build AI for operators, then measure what it returns.">
+<link rel="canonical" href="https://www.firesidelabs.ai/">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://www.firesidelabs.ai">
-<meta property="og:image" content="https://www.firesidelabs.ai/forge/forge-leg1-v1.webp">
+<meta property="og:title" content="Fireside Labs | Applied AI and data science">
+<meta property="og:description" content="Explore the statistical models and custom AI systems we build for mid-sized businesses.">
+<meta property="og:url" content="https://www.firesidelabs.ai/">
+<meta property="og:image" content="https://www.firesidelabs.ai/fireside-labs.jpg">
+<meta property="og:image:alt" content="The Fireside Labs console showing a marketing mix model">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Fireside Labs · AI That Pays Back">
-<meta name="twitter:description" content="We build AI for operators, then measure what it returns.">
-<meta name="twitter:image" content="https://www.firesidelabs.ai/forge/forge-leg1-v1.webp">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Manrope:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/home/scrollcraft-030.css">
-<link rel="preload" as="image" href="/forge/forge-leg1-v1.webp">
-
-<script>
-  (function(c,l,a,r,i,t,y){
-    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-  })(window, document, "clarity", "script", "wlk77i4qkl");
-</script>
-
-<style>
-  :root {
-    --sc-canvas:     #0E0A08;
-    --sc-surface:    #19120D;
-    --sc-ink:        #F4EADC;
-    --sc-ink-soft:   #C9B8A4;
-    --sc-accent:     #E08A45;
-    --sc-accent-ink: #170C05;
-    --sc-font-display: "Fraunces", Georgia, serif;
-    --sc-font-text:    "Manrope", system-ui, sans-serif;
-
-    --copper: #C87533;
-    --ember:  #FFB25C;
-    --iron-edge: rgba(255, 214, 170, 0.10);
-  }
-
-  body { background: var(--sc-canvas); }
-
-  /* Posters sit in <picture> for the phone crop, so position that wrapper. */
-  .sc-world__seg > picture { position: absolute; inset: 0; z-index: 0; }
-  .sc-world__seg > picture > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-
-  /* ── Chrome: wordmark and the one ask ───────────────────────── */
-  .bar {
-    position: fixed; inset: 0 0 auto 0; z-index: 70;
-    display: flex; align-items: center; justify-content: space-between;
-    padding: 1.1rem var(--sc-gutter);
-    pointer-events: none;
-  }
-  .bar a { pointer-events: auto; }
-  .mark {
-    display: inline-flex; align-items: center; gap: 0.55rem;
-    color: var(--sc-ink); text-decoration: none;
-    font: 700 0.95rem/1 var(--sc-font-text); letter-spacing: 0.01em;
-    text-shadow: 0 1px 12px rgba(0,0,0,0.6);
-  }
-  .mark svg { width: 1.25rem; height: 1.25rem; }
-  .cta {
-    display: inline-flex; align-items: center; gap: 0.55rem;
-    padding: 0.85rem 1.25rem 0.85rem 1.05rem; border-radius: 0.6rem;
-    background: var(--copper); color: var(--sc-accent-ink);
-    font: 700 0.92rem/1 var(--sc-font-text); text-decoration: none; white-space: nowrap;
-    box-shadow: 0 0.6rem 1.6rem -0.6rem rgba(200, 117, 51, 0.6), inset 0 1px 0 rgba(255, 220, 180, 0.35);
-    transition: transform 140ms var(--sc-ease-out), background-color 160ms var(--sc-ease-out);
-  }
-  .cta svg { width: 1rem; height: 1rem; }
-  .cta:active { transform: scale(0.97); }
-  .cta:focus-visible, .mark:focus-visible, .map button:focus-visible, .foot a:focus-visible {
-    outline: 2px solid var(--ember); outline-offset: 3px; border-radius: 0.4rem;
-  }
-  @media (hover: hover) and (pointer: fine) { .cta:hover { background: #D6843F; } }
-  .bar .cta { padding: 0.7rem 1rem 0.7rem 0.9rem; font-size: 0.85rem; }
-
-  /* ── The forge map (signature move) ─────────────────────────── */
-  .map {
-    position: fixed; right: var(--sc-gutter); top: 50%; z-index: 65;
-    transform: translateY(-50%);
-    margin: 0; padding: 0.9rem 0.8rem; list-style: none;
-    background: rgba(20, 14, 10, 0.72);
-    border-radius: 0.8rem;
-    box-shadow: 0 1rem 2.5rem -1rem rgba(0,0,0,0.7), inset 0 1px 0 var(--iron-edge);
-  }
-  .map::before {
-    content: ""; position: absolute; left: 1.32rem; top: 1.5rem; bottom: 1.5rem; width: 2px;
-    background: linear-gradient(180deg, rgba(200,117,51,0.9) 0 var(--route, 0%), rgba(201,184,164,0.18) var(--route, 0%));
-  }
-  .map li { position: relative; }
-  .map button {
-    display: grid; grid-template-columns: 1.1rem auto; align-items: center; gap: 0.7rem;
-    width: 100%; padding: 0.45rem 0.4rem; background: none; border: 0; cursor: pointer;
-    color: var(--sc-ink-soft); text-align: left;
-    font: 600 0.78rem/1.2 var(--sc-font-text); letter-spacing: 0.02em;
-    transition: color 160ms var(--sc-ease-out);
-  }
-  .map .dot {
-    width: 0.62rem; height: 0.62rem; margin-left: 0.25rem; border-radius: 50%;
-    background: #3A2E26; box-shadow: inset 0 0 0 1.5px rgba(201,184,164,0.35);
-    transition: background-color 200ms var(--sc-ease-out), box-shadow 200ms var(--sc-ease-out), transform 200ms var(--sc-ease-out);
-  }
-  .map .stamp {
-    display: block; margin-top: 0.2rem; color: var(--sc-accent);
-    font-weight: 700; font-size: 0.72rem; letter-spacing: 0.01em;
-    opacity: 0; transform: translateY(-3px);
-    transition: opacity 260ms var(--sc-ease-out), transform 260ms var(--sc-ease-out);
-  }
-  .map li.is-passed .dot { background: var(--copper); box-shadow: none; }
-  .map li.is-passed .stamp { opacity: 1; transform: none; }
-  .map li[aria-current="true"] button { color: var(--sc-ink); }
-  .map li[aria-current="true"] .dot {
-    background: var(--ember); transform: scale(1.25);
-    box-shadow: 0 0 0 4px rgba(255,178,92,0.18), 0 0.2rem 0.9rem rgba(255,140,50,0.55);
-  }
-  @media (hover: hover) and (pointer: fine) { .map button:hover { color: var(--sc-ink); } }
-
-  /* ── Copy windows ───────────────────────────────────────────── */
-  .scrim { position: absolute; inset: 0; opacity: 0; pointer-events: none; }
-  .scrim--hero  { background: linear-gradient(to top right, rgba(14,10,8,0.96) 0%, rgba(14,10,8,0.86) 30%, rgba(14,10,8,0.5) 46%, rgba(14,10,8,0) 64%); }
-  .scrim--lead  { background: linear-gradient(to right, rgba(14,10,8,0.95) 0%, rgba(14,10,8,0.9) 36%, rgba(14,10,8,0.55) 50%, rgba(14,10,8,0) 66%); }
-  .scrim--trail { background: linear-gradient(to left, rgba(14,10,8,0.95) 0%, rgba(14,10,8,0.9) 46%, rgba(14,10,8,0.55) 60%, rgba(14,10,8,0) 74%); }
-
-  .copy { max-width: 34rem; }
-  .copy--lead  { position: absolute; left: var(--sc-gutter); bottom: clamp(3rem, 11vh, 8rem); }
-  .copy--mid   { position: absolute; left: var(--sc-gutter); top: 50%; translate: 0 -50%; }
-  .copy--trail { position: absolute; right: calc(var(--sc-gutter) + 15rem); top: 50%; translate: 0 -50%; }
-
-  .hero-h {
-    margin: 0; font-family: var(--sc-font-display); font-weight: 600;
-    font-size: clamp(3.2rem, 1.8rem + 5vw, 6.4rem); line-height: 0.95; letter-spacing: -0.035em;
-    font-variation-settings: "opsz" 144; text-wrap: balance;
-  }
-  .hero-h em { font-style: italic; font-weight: 500; color: var(--sc-accent); }
-  .lede { margin: 1.25rem 0 1.75rem; color: var(--sc-ink-soft); font-size: var(--sc-t-lg); line-height: 1.5; max-width: 30ch; }
-
-  .kicker {
-    display: block; margin-bottom: 0.9rem; color: var(--sc-accent);
-    font: 700 0.78rem/1 var(--sc-font-text); letter-spacing: 0.12em; text-transform: uppercase;
-  }
-  .station-h {
-    margin: 0; font: 600 clamp(2.2rem, 1.4rem + 2.8vw, 3.8rem)/1 var(--sc-font-display);
-    letter-spacing: -0.03em; text-wrap: balance;
-  }
-  .station-p { margin: 1rem 0 0; color: var(--sc-ink-soft); max-width: 42ch; line-height: 1.6; }
-  .figs {
-    display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 0.4rem 2rem;
-    margin: 1.6rem 0 0; padding: 1.1rem 0 0; border-top: 1px solid rgba(244,234,220,0.14);
-  }
-  .figs div { display: grid; gap: 0.3rem; }
-  .figs dt { order: 2; color: var(--sc-ink-soft); font-size: var(--sc-t-sm); line-height: 1.35; max-width: 12ch; }
-  .figs dd {
-    order: 1; margin: 0; font: 600 clamp(1.7rem, 1.2rem + 1.2vw, 2.4rem)/1 var(--sc-font-display);
-    letter-spacing: -0.02em; color: var(--sc-ink); font-variant-numeric: tabular-nums;
-  }
-  .figs--two { grid-template-columns: repeat(2, auto); }
-
-  .copy--wide { max-width: 46rem; }
-  .tools {
-    display: grid; grid-template-columns: 1fr 1fr; gap: 0 2rem;
-    margin: 1.4rem 0 0; padding: 0; list-style: none;
-  }
-  .tools li { padding: 0.7rem 0; border-top: 1px solid rgba(244,234,220,0.12); }
-  .tools b { display: block; font-weight: 700; font-size: var(--sc-t-base); }
-  .tools span { display: block; margin-top: 0.15rem; color: var(--sc-ink-soft); font-size: var(--sc-t-sm); line-height: 1.4; }
-
-  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; }
-  .tour {
-    display: inline-flex; align-items: center; gap: 0.5rem;
-    padding: 0.85rem 1.15rem; border-radius: 0.6rem; cursor: pointer;
-    background: rgba(244,234,220,0.08); color: var(--sc-ink);
-    border: 1px solid rgba(244,234,220,0.22);
-    font: 700 0.92rem/1 var(--sc-font-text);
-    transition: background-color 160ms var(--sc-ease-out), transform 140ms var(--sc-ease-out);
-  }
-  .tour svg { width: 0.9rem; height: 0.9rem; }
-  .tour:active { transform: scale(0.97); }
-  .tour:focus-visible, .tour-stop:focus-visible { outline: 2px solid var(--ember); outline-offset: 3px; }
-  @media (hover: hover) and (pointer: fine) { .tour:hover { background: rgba(244,234,220,0.14); } }
-  .tour-stop {
-    position: fixed; left: 50%; bottom: 1.25rem; z-index: 75; transform: translateX(-50%);
-    display: none; align-items: center; gap: 0.5rem;
-    padding: 0.6rem 1rem; border-radius: 999px; cursor: pointer;
-    background: rgba(20,14,10,0.85); color: var(--sc-ink); border: 1px solid rgba(244,234,220,0.2);
-    font: 700 0.8rem/1 var(--sc-font-text);
-  }
-  .tour-stop svg { width: 0.8rem; height: 0.8rem; }
-  body.is-touring .tour-stop { display: inline-flex; }
-  .tour-stop .i-play, body.is-paused .tour-stop .i-pause { display: none; }
-  body.is-paused .tour-stop .i-play { display: block; }
-
-  .ledger { margin: 1.4rem 0 0; padding: 0; list-style: none; }
-  .ledger li {
-    display: grid; grid-template-columns: 5.5rem 1fr; gap: 1rem; align-items: baseline;
-    padding: 0.8rem 0; border-top: 1px solid rgba(244,234,220,0.12);
-  }
-  .ledger b { font: 600 1.9rem/1 var(--sc-font-display); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
-  .ledger span { color: var(--sc-ink-soft); font-size: var(--sc-t-sm); line-height: 1.45; }
-
-  .finale-h { margin: 0; font: 600 clamp(2.8rem, 1.6rem + 4vw, 5.2rem)/0.98 var(--sc-font-display); letter-spacing: -0.035em; }
-  .finale-h em { font-style: italic; font-weight: 500; color: var(--sc-accent); }
-  .foot {
-    display: flex; flex-wrap: wrap; gap: 0.5rem 1.4rem; margin-top: 2.2rem;
-    font-size: var(--sc-t-xs); color: var(--sc-ink-soft);
-  }
-  .foot a { color: var(--sc-ink-soft); text-decoration: none; font-weight: 600; }
-  @media (hover: hover) and (pointer: fine) { .foot a:hover { color: var(--sc-ink); } }
-
-  /* ── Phone ──────────────────────────────────────────────────── */
-  @media (max-width: 860px) {
-    .map {
-      top: auto; bottom: 0.75rem; left: 50%; right: auto; transform: translateX(-50%);
-      display: flex; gap: 0.1rem; padding: 0.45rem 0.6rem; border-radius: 999px;
-    }
-    .map::before { display: none; }
-    .map button { grid-template-columns: auto; padding: 0.35rem; }
-    .map button .label { display: none; }
-    .map .dot { margin: 0; width: 0.7rem; height: 0.7rem; }
-    .copy, .copy--lead, .copy--mid, .copy--trail {
-      left: var(--sc-gutter); right: var(--sc-gutter); max-width: none;
-      top: auto; bottom: 4.5rem; translate: none;
-    }
-    .scrim--hero, .scrim--lead, .scrim--trail {
-      background: linear-gradient(to top, rgba(14,10,8,0.97) 0%, rgba(14,10,8,0.93) 52%, rgba(14,10,8,0.6) 64%, rgba(14,10,8,0) 80%);
-    }
-    .scrim--hero {
-      background: linear-gradient(to top, rgba(14,10,8,0.97) 0%, rgba(14,10,8,0.9) 36%, rgba(14,10,8,0.45) 48%, rgba(14,10,8,0) 58%);
-    }
-    .scrim--finale {
-      background: linear-gradient(to top, rgba(14,10,8,0.97) 0%, rgba(14,10,8,0.93) 60%, rgba(14,10,8,0.6) 72%, rgba(14,10,8,0) 86%);
-    }
-    .hero-h { font-size: clamp(2.6rem, 11vw, 3.4rem); }
-    .lede { font-size: 1.02rem; margin: 0.9rem 0 1.3rem; }
-    .station-h { font-size: 2rem; }
-    .station-p { font-size: 0.95rem; line-height: 1.5; }
-    .figs { grid-template-columns: repeat(3, 1fr); gap: 0.4rem 1rem; margin-top: 1rem; padding-top: 0.8rem; }
-    .figs--two { grid-template-columns: repeat(2, 1fr); }
-    .figs dd { font-size: 1.5rem; }
-    .figs dt { font-size: 0.78rem; }
-    .ledger li { grid-template-columns: 4.3rem 1fr; padding: 0.55rem 0; }
-    .ledger b { font-size: 1.5rem; }
-    .bar .cta { display: none; }
-  }
-  @media (max-width: 860px) {
-    .tools { grid-template-columns: 1fr 1fr; gap: 0 0.9rem; margin-top: 0.8rem; }
-    .tools li { padding: 0.45rem 0; }
-    .tools b { font-size: 0.85rem; }
-    .tools span { display: none; }
-    body.is-touring .tour-stop { bottom: 4.2rem; }
-  }
-  @media (max-width: 860px) and (max-height: 700px) {
-    .station-p { display: none; }
-  }
-</style>
+    <!-- Microsoft Clarity -->
+    <script type="text/javascript">
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "wlk77i4qkl");
+    </script>
+<link rel="stylesheet" href="/src/home/style.css">
 </head>
-<body>
-
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="flame" viewBox="0 0 24 24">
-    <path d="M12.2 2.5c.6 3.1-1 4.8-2.6 6.6C8 10.9 6.5 12.7 6.5 15.4A5.5 5.5 0 0 0 12 21a5.5 5.5 0 0 0 5.5-5.6c0-2.2-1-3.9-2.2-5.2.1 1.6-.5 2.8-1.6 3.4.4-3.4-.4-7.3-1.5-10.1Z" fill="#C87533"/>
-    <path d="M12 21a2.9 2.9 0 0 1-2.9-3c0-1.7 1.3-2.7 2.3-3.9.3 1 .9 1.6 1.7 1.9.7-.7 1-1.4 1.1-2.2.8.9 1.2 2 1.2 3.3A3 3 0 0 1 12 21Z" fill="#FFC27A"/>
-  </symbol>
-  <symbol id="flame-ink" viewBox="0 0 24 24">
-    <path d="M12.2 2.5c.6 3.1-1 4.8-2.6 6.6C8 10.9 6.5 12.7 6.5 15.4A5.5 5.5 0 0 0 12 21a5.5 5.5 0 0 0 5.5-5.6c0-2.2-1-3.9-2.2-5.2.1 1.6-.5 2.8-1.6 3.4.4-3.4-.4-7.3-1.5-10.1Z" fill="currentColor"/>
-  </symbol>
-  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h13m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<body id="home">
+<svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="fire" viewBox="0 0 36 42"><path d="M21 0c2 8-4 12-8 17-4 5-5 11-1 17C3 31 1 21 7 14c-1 5 1 6 1 6C9 13 19 8 21 0Z"/><path d="M24 7c2 10-11 13-11 23 0 6 4 10 9 11-5-6-2-11 3-17 3-4 4-11-1-17Z"/><path d="M30 17c1 9-10 13-6 22 8-3 13-13 6-22Z"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M5.5 18.5 18.5 5.5m-12 0h12v12"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+ <symbol id="plus" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18"/></symbol>
+ <symbol id="right" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+ <symbol id="bars" viewBox="0 0 24 24"><path d="M2 12v1m4-6v10m4-14v18m4-15v12m4-9v6m4-4v2"/></symbol>
+ <symbol id="lens" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6m-15.5-9 3.2-3.1 2.6 2.6 2.1-2.2 2.6 2.6"/></symbol>
+ <symbol id="follow" viewBox="0 0 24 24"><path d="M9 16H6l-4 3V5q0-2 2-2h12q2 0 2 2v3"/><path d="M13 10h7q2 0 2 2v9l-3.5-2.5H13q-2 0-2-2V12q0-2 2-2Z"/></symbol>
+ <symbol id="pair" viewBox="0 0 24 24"><path d="M9 4H3q-1 0-1 1v14q0 1 1 1h6M15 4h6q1 0 1 1v14q0 1-1 1h-6M12 2v20M2 16l5-5 2 2m6 0 3-3 4 4"/><circle cx="6.5" cy="8" r=".8"/></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 8 6 4-6 4z"/></symbol>
+ <symbol id="models" viewBox="0 0 24 24"><path d="M3 3v18h18M6 16c3-8 7-11 15-11"/><path d="m6 18 4-3 4 1 7-6" stroke-dasharray="2 3"/></symbol>
+ <symbol id="chain" viewBox="0 0 24 24"><path d="m9 15 6-6m-4-4 1.5-1.5a5.7 5.7 0 1 1 8 8L17 15a5.7 5.7 0 0 1-7.4.4M13 19l-1.5 1.5a5.7 5.7 0 1 1-8-8L7 9a5.7 5.7 0 0 1 7.4-.4"/></symbol>
 </svg>
-
-<header class="bar">
-  <a class="mark" href="/" aria-label="Fireside Labs home"><svg aria-hidden="true"><use href="#flame"/></svg>Fireside Labs</a>
-  <a class="cta" href="/contact"><svg aria-hidden="true"><use href="#flame-ink"/></svg>Have a Fireside</a>
+<a class="skip" href="#console">Skip to projects</a>
+<header class="shell top">
+  <a class="brand" href="#home"><svg aria-hidden="true"><use href="#fire"/></svg>Fireside Labs</a>
+  <nav aria-label="Main" id="nav">
+    <a href="/work">Work</a><a href="/services">Services</a><a href="/research">Research</a><a href="/about">About</a><a href="/contact">Contact</a>
+  </nav>
+  <a class="pill book" href="https://cal.com/firesidelabs/15min" target="_blank" rel="noopener"><span>Book a <b>15-minute </b>call</span> <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button>
 </header>
-
-<nav aria-label="The forge">
-  <ol class="map">
-    <li data-leg="0" data-from="0" data-at="0"><button type="button"><span class="dot" aria-hidden="true"></span><span class="label">Hearth</span></button></li>
-    <li data-leg="1" data-from="0.151" data-at="0.22"><button type="button"><span class="dot" aria-hidden="true"></span><span class="label">Into the fire</span></button></li>
-    <li data-leg="2" data-from="0.301" data-at="0.378"><button type="button"><span class="dot" aria-hidden="true"></span><span class="label">CallPulse<span class="stamp">80% fewer uncalled leads</span></span></button></li>
-    <li data-leg="3" data-from="0.452" data-at="0.534"><button type="button"><span class="dot" aria-hidden="true"></span><span class="label">Librarian<span class="stamp">3M+ images searchable</span></span></button></li>
-    <li data-leg="4" data-from="0.592" data-at="0.644"><button type="button"><span class="dot" aria-hidden="true"></span><span class="label">Studio<span class="stamp">An ad in 2 minutes</span></span></button></li>
-    <li data-leg="5" data-from="0.699" data-at="0.769"><button type="button"><span class="dot" aria-hidden="true"></span><span class="label">The record<span class="stamp">$1.1M · $8M · 13%</span></span></button></li>
-    <li data-leg="6" data-from="0.849" data-at="0.973"><button type="button"><span class="dot" aria-hidden="true"></span><span class="label">Pull up a chair</span></button></li>
-  </ol>
-</nav>
-
-<button class="tour-stop" type="button" data-tour-stop aria-pressed="false"><svg class="i-pause" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg><svg class="i-play" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg><span>Pause</span></button>
-
-<main data-sc-mode="worldflight" data-sc-seam="0.16" data-sc-lerp="0.14">
-
-  <div data-sc-world>
-    <div data-sc-segment data-sc-w="1.32" data-sc-linger="0.2" data-sc-waypoint="Hearth">
-      <picture>
-        <source media="(max-width: 860px)" srcset="/forge/forge-leg1-v1-m.webp">
-        <img class="sc-world__poster" src="/forge/forge-leg1-v1.webp" alt="" decoding="async">
-      </picture>
-      <video data-sc-src="/forge/forge-leg1-v2.mp4" data-sc-src-mobile="/forge/forge-leg1-v1-m.mp4" data-sc-lerp="0.14" muted playsinline></video>
+<main>
+  <div class="hero">
+    <div class="intro">
+      <h1>Applied AI and <em>data science<span>.</span></em></h1>
+      <p>Fireside Labs consultants build models and software for mid-sized businesses.<br> We help teams plan ad spend, forecast demand and follow up with leads.</p>
     </div>
-    <div data-sc-segment data-sc-w="1.32" data-sc-waypoint="Into the fire">
-      <picture>
-        <source media="(max-width: 860px)" srcset="/forge/forge-leg2-v1-m.webp">
-        <img class="sc-world__poster" src="/forge/forge-leg2-v1.webp" alt="" decoding="async">
-      </picture>
-      <video data-sc-src="/forge/forge-leg2-v2.mp4" data-sc-src-mobile="/forge/forge-leg2-v1-m.mp4" data-sc-lerp="0.14" muted playsinline></video>
-    </div>
-    <div data-sc-segment data-sc-w="1.32" data-sc-linger="0.25" data-sc-waypoint="CallPulse">
-      <picture>
-        <source media="(max-width: 860px)" srcset="/forge/forge-leg3-v1-m.webp">
-        <img class="sc-world__poster" src="/forge/forge-leg3-v1.webp" alt="" decoding="async">
-      </picture>
-      <video data-sc-src="/forge/forge-leg3-v2.mp4" data-sc-src-mobile="/forge/forge-leg3-v1-m.mp4" data-sc-lerp="0.14" muted playsinline></video>
-    </div>
-    <div data-sc-segment data-sc-w="2.16" data-sc-linger="0.25" data-sc-waypoint="Librarian">
-      <picture>
-        <source media="(max-width: 860px)" srcset="/forge/forge-leg4-v1-m.webp">
-        <img class="sc-world__poster" src="/forge/forge-leg4-v1.webp" alt="" decoding="async">
-      </picture>
-      <video data-sc-src="/forge/forge-leg4-v2.mp4" data-sc-src-mobile="/forge/forge-leg4-v1-m.mp4" data-sc-lerp="0.14" muted playsinline></video>
-    </div>
-    <div data-sc-segment data-sc-w="1.32" data-sc-waypoint="The record">
-      <picture>
-        <source media="(max-width: 860px)" srcset="/forge/forge-leg5-v2-m.webp">
-        <img class="sc-world__poster" src="/forge/forge-leg5-v2.webp" alt="" decoding="async">
-      </picture>
-      <video data-sc-src="/forge/forge-leg5-v3.mp4" data-sc-src-mobile="/forge/forge-leg5-v2-m.mp4" data-sc-lerp="0.14" muted playsinline></video>
-    </div>
-    <div data-sc-segment data-sc-w="1.32" data-sc-waypoint="Pull up a chair">
-      <picture>
-        <source media="(max-width: 860px)" srcset="/forge/forge-leg6-v1-m.webp">
-        <img class="sc-world__poster" src="/forge/forge-leg6-v1.webp" alt="" decoding="async">
-      </picture>
-      <video data-sc-src="/forge/forge-leg6-v2.mp4" data-sc-src-mobile="/forge/forge-leg6-v1-m.mp4" data-sc-lerp="0.14" muted playsinline></video>
-    </div>
-  </div>
-
-  <div data-sc-world-copy>
-    <!-- Scrims are siblings of the copy they protect; the page script mirrors
-         each one's opacity from its copy block. -->
-    <div class="scrim scrim--hero" data-scrim-for="c-hero" aria-hidden="true"></div>
-    <div class="scrim scrim--lead" data-scrim-for="c-callpulse" aria-hidden="true"></div>
-    <div class="scrim scrim--trail" data-scrim-for="c-librarian" aria-hidden="true"></div>
-    <div class="scrim scrim--lead" data-scrim-for="c-studio" aria-hidden="true"></div>
-    <div class="scrim scrim--trail" data-scrim-for="c-record" aria-hidden="true"></div>
-    <div class="scrim scrim--lead" data-scrim-for="c-workshop" aria-hidden="true"></div>
-    <div class="scrim scrim--hero scrim--finale" data-scrim-for="c-finale" aria-hidden="true"></div>
-
-    <div class="copy copy--lead" id="c-hero" data-sc-copy data-sc-window="hero">
-      <h1 class="hero-h">AI that <em>pays back.</em></h1>
-      <p class="lede">We build AI for operators, then measure what it returns.</p>
-      <div class="actions">
-        <a class="cta" href="/contact"><svg aria-hidden="true"><use href="#flame-ink"/></svg>Have a Fireside</a>
-        <button class="tour" type="button" data-tour><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg>Play the tour</button>
+    <section id="console" tabindex="-1" aria-label="Interactive examples of our consulting work">
+      <div class="console">
+        <div class="base"></div><div class="pressed"></div>
+        <div class="metal"><span>Selected work</span><span id="counter"></span><button id="bank" hidden aria-label="Show more project keys">More <svg><use href="#right"/></svg></button></div>
+        <div class="screen">
+          <div class="scope" aria-live="polite" aria-atomic="true">
+            <span id="project"></span><h2 id="statement"></h2>
+          </div>
+          <button id="pause" aria-label="Pause animation" title="Pause animation">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6v12M16 6v12"/></svg>
+          </button>
+          <div class="plot"><canvas id="monitor" role="img"></canvas><input id="budget" hidden type="range" min="0" max="100" step="5" value="55" aria-label="Search spend, in thousands of dollars"></div>
+          <div class="output">
+            <strong id="result"></strong>
+            <button id="read" aria-controls="story" aria-expanded="false"><span>How it works</span><svg aria-hidden="true"><use href="#down"/></svg></button>
+          </div>
+        </div>
+        <div id="keys" role="group" aria-label="Select a project"></div>
+        <button id="dial" title="Turn to the next project" aria-label="Next project"><i></i></button>
       </div>
-    </div>
-
-    <section class="copy copy--mid" id="c-callpulse" data-sc-copy data-sc-window="0.312 0.444" aria-labelledby="cp-h">
-      <span class="kicker">CallPulse · Conversation intelligence</span>
-      <h2 class="station-h" id="cp-h">Every call, heard.</h2>
-      <p class="station-p">A national aesthetic surgery group needed every consult call graded against its own sales and service standards. We built it in-house, running on their hardware, refreshed daily.</p>
-      <dl class="figs">
-        <div><dt>fewer leads left uncalled</dt><dd>80%</dd></div>
-        <div><dt>less time auditing calls</dt><dd>80%</dd></div>
-        <div><dt>a year in platform fees, never needed</dt><dd>$120K</dd></div>
-      </dl>
+      <div class="sidenote"><span>Pick a project</span><svg viewBox="0 0 60 51" aria-hidden="true"><path d="M2 46C26 45 41 32 47 6M31 18Q39 12 48 5L55 24"/></svg></div>
+      <div id="examples" role="group" aria-label="Illustrative examples" hidden></div>
+      <article id="story" tabindex="-1" aria-labelledby="impact" hidden>
+        <div class="storytop"><div id="case-name"></div><button type="button" id="copy"><svg aria-hidden="true"><use href="#chain"/></svg><span aria-live="polite">Copy link</span></button><button id="close" aria-label="Close project details"><svg><use href="#plus"/></svg></button></div>
+        <input id="share-url" type="text" readonly aria-label="Select and copy this link" hidden>
+        <h3 id="impact"></h3>
+        <figure id="response-chart" hidden>
+          <figcaption>Estimated orders by channel spend</figcaption>
+          <svg viewBox="0 0 320 159" role="img" aria-label="Search levels off sooner than social. Dots mark the current split of the sample budget.">
+            <path class="axes" d="M29 11V132H307M29 92H307M29 52H307M29 12H307"/>
+            <g class="ticks"><text x="2" y="16">300</text><text x="2" y="56">200</text><text x="2" y="96">100</text><text x="24" y="151">$0</text><text x="152" y="151">$50k</text><text x="273" y="151">$100k</text></g>
+            <g class="social-line"><path/><circle r="4.5"/></g>
+            <g class="search-line"><path/><circle r="4.5"/></g>
+          </svg>
+          <div class="chart-key"><span id="search-value"></span><span id="social-value"></span></div>
+        </figure>
+        <div id="account"></div>
+        <div class="case-links">
+          <a class="pill" href="https://cal.com/firesidelabs/15min" target="_blank" rel="noopener">Talk about your project <svg><use href="#arrow"/></svg></a>
+          <button class="link" id="next"><span></span><svg><use href="#right"/></svg></button>
+        </div>
+      </article>
+      <noscript><a href="/work">Read the client projects</a></noscript>
     </section>
-
-    <section class="copy copy--trail" id="c-librarian" data-sc-copy data-sc-window="0.5 0.589" aria-labelledby="lib-h">
-      <span class="kicker">Librarian · Visual search</span>
-      <h2 class="station-h" id="lib-h">One photo finds its match.</h2>
-      <p class="station-p">Show it one before-and-after photo and it finds the most similar results across the group's entire archive, with consent and face-blur checks on everything a prospect sees. Sales, scheduling, marketing and nursing use it daily.</p>
-      <dl class="figs figs--two">
-        <div><dt>images searchable</dt><dd>3M+</dd></div>
-        <div><dt>photo sorting accuracy, by body area and angle</dt><dd>94 / 98%</dd></div>
-      </dl>
-    </section>
-
-    <section class="copy copy--mid" id="c-studio" data-sc-copy data-sc-window="0.599 0.688" aria-labelledby="st-h">
-      <span class="kicker">Studio and Creator · Creative production</span>
-      <h2 class="station-h" id="st-h">Creative in minutes.</h2>
-      <p class="station-p">Before-and-after retouching and video ad edits normally wait in a designer's queue. For the same group, a marketer drops in a patient folder and gets publish-ready pairs in under a minute, and a storyboard becomes finished 4:5 and 9:16 ads in about two.</p>
-      <dl class="figs">
-        <div><dt>patient folder to publish-ready before and after</dt><dd>&lt;1 min</dd></div>
-        <div><dt>storyboard to finished video ad</dt><dd>2 min</dd></div>
-        <div><dt>GPU on site; photos never leave</dt><dd>1</dd></div>
-      </dl>
-    </section>
-
-    <section class="copy copy--trail" id="c-record" data-sc-copy data-sc-window="0.74 0.803" aria-labelledby="rec-h">
-      <span class="kicker">Earlier work</span>
-      <h2 class="station-h" id="rec-h">Measured in P&amp;L.</h2>
-      <ul class="ledger">
-        <li><b>$1.1M</b><span>annual cost reduction, national health insurer</span></li>
-        <li><b>$8M</b><span>working capital released, transportation and logistics</span></li>
-        <li><b>13%</b><span>fewer no-shows, multi-location healthcare operator</span></li>
-      </ul>
-    </section>
-
-    <section class="copy copy--mid copy--wide" id="c-workshop" data-sc-copy data-sc-window="0.812 0.892" aria-labelledby="ws-h">
-      <span class="kicker">The workshop</span>
-      <h2 class="station-h" id="ws-h">What else we build.</h2>
-      <ul class="tools">
-        <li><b>Uplift modeling</b><span>which customers your outreach actually moves</span></li>
-        <li><b>Propensity scoring</b><span>who is likely to book, buy or cancel</span></li>
-        <li><b>Cancellation prediction</b><span>fewer no-shows, fuller schedules</span></li>
-        <li><b>Ad signal engineering</b><span>feed ad platforms the conversions worth paying for</span></li>
-        <li><b>Marketing mix and incrementality</b><span>what each channel really returns</span></li>
-        <li><b>Demand forecasting</b><span>buffers sized by data instead of habit</span></li>
-        <li><b>Next best action</b><span>the right call, text or offer for each lead</span></li>
-        <li><b>Private language and vision models</b><span>on your own hardware, your data stays in</span></li>
-      </ul>
-    </section>
-
-    <div class="copy copy--lead" id="c-finale" data-sc-copy data-sc-window="finale">
-      <h2 class="finale-h">Pull up <em>a chair.</em></h2>
-      <p class="lede">15 minutes. No pitch, no deck. Tell us what is costing you time and money, and we will tell you honestly whether AI can fix it.</p>
-      <div class="actions">
-        <a class="cta" href="/contact"><svg aria-hidden="true"><use href="#flame-ink"/></svg>Have a Fireside<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-        <button class="tour" type="button" data-tour data-tour-replay><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5V2L7 6l5 4V7a5 5 0 1 1-5 5H5a7 7 0 1 0 7-7z" fill="currentColor"/></svg>Replay the tour</button>
-      </div>
-      <p class="foot">
-        <a href="/services">Services</a><a href="/work">Work</a><a href="/research">Research</a><a href="/benchmarks">Benchmarks</a><a href="/about">About</a><a href="mailto:j.nguyen@firesidelabs.ai">j.nguyen@firesidelabs.ai</a>
-      </p>
-    </div>
   </div>
+  <section id="work" class="shell proof" aria-labelledby="work-title">
+    <h2 class="label" id="work-title">Client work</h2>
 
-  <div data-sc-spacer aria-hidden="true"></div>
+  </section>
+  <section id="services" class="shell block split">
+    <div><p class="label">Services</p><h2>Where we <em>can help.</em></h2><a class="link more-services" href="/services">Explore services <svg><use href="#right"/></svg></a></div>
+    <div class="list">
+      <details open>
+        <summary>Model a business decision <svg><use href="#plus"/></svg></summary>
+        <p>Where should the next ad dollar go? Which bookings need a reminder? We use statistics and machine learning to build marketing mix models, demand forecasts and propensity models. Then we test how well they guide those decisions.</p>
+      </details>
+      <details>
+        <summary>Build a custom AI system <svg><use href="#plus"/></svg></summary>
+        <p>Show us a task your team repeats. We measure the cost, test a solution on examples from your business and build it into the tools your team uses. Sensitive data can stay on your own hardware.</p>
+      </details>
+      <details>
+        <summary>Improve a system you already use <svg><use href="#plus"/></svg></summary>
+        <p>Bring the cases your current AI gets wrong. We compare models and fine-tune where it helps, then measure accuracy, response time and cost against the original system.</p>
+      </details>
+      <details>
+        <summary>Work with an embedded architect <svg><use href="#plus"/></svg></summary>
+        <p>Jordan works with your engineers to make technical decisions, review implementations and set up tests that catch issues before they reach your customers.</p>
+      </details>
+    </div>
+  </section>
+  <section id="research" class="shell block">
+    <p class="label">Research</p>
+    <div class="section-title"><h2>What we <em>test.</em></h2><a class="link" href="/research">All research <svg><use href="#arrow"/></svg></a></div>
+    <div class="feature">
+      <div>
+        <h3>When should AI ask a question?</h3>
+        <p>On 100 tasks, a local model chose the right tool and supplied the right inputs 87 times. In 10 more cases, it asked a clarifying question. That distinction matters when a tool can send an email or book an appointment.</p>
+        <a class="link" href="/papers/Local_vs_Cloud_Tool_Calling.html" target="_blank" rel="noopener">Read the study <svg><use href="#arrow"/></svg></a>
+      </div>
+      <figure class="study-chart">
+        <figcaption>Gemma 4 E2B Q6_K <span>100 tasks</span></figcaption>
+        <div class="dots" aria-hidden="true"></div>
+        <ul>
+          <li><b>87</b><span>Exact matches</span></li>
+          <li><b>10</b><span>Clarifying questions</span></li>
+          <li><b>3</b><span>Other misses</span></li>
+        </ul>
+      </figure>
+    </div>
+    <div class="studies">
+      <a href="/papers/Chimera_Beats_Both_Parents.html" target="_blank" rel="noopener"><small>Model architecture</small><h3>Can one model inherit a skill from another?</h3><svg><use href="#arrow"/></svg></a>
+      <a href="/papers/Beyond_Top1_Accuracy_LLM_Production_Reliability.html" target="_blank" rel="noopener"><small>Reliability</small><h3>Does rephrasing a question change the answer?</h3><svg><use href="#arrow"/></svg></a>
+    </div>
+  </section>
+  <section id="about" class="shell block split">
+    <div><p class="label">About</p><h2>Fireside <em>Labs.</em></h2></div>
+    <div class="bio"><p>Jordan Nguyen leads Fireside Labs. He’s spent a decade applying statistics and machine learning inside operating businesses.</p><p>Our consulting work starts with the people who do the job. We look at the decisions they make, the work they repeat and the data they have. Then we build and test a model or a system they can use.</p><a class="link" href="/about">More about the lab <svg><use href="#arrow"/></svg></a></div>
+  </section>
+  <section class="closing">
+    <svg class="mark" aria-hidden="true"><use href="#fire"/></svg>
+    <h2>What would you <em>change?</em></h2>
+    <p>Bring a decision you’re weighing or a task that takes too long. In 15 minutes, we’ll talk through what a model or custom software could do for your team.</p>
+    <a class="pill" href="https://cal.com/firesidelabs/15min" target="_blank" rel="noopener">Book a 15-minute call <svg><use href="#arrow"/></svg></a>
+  </section>
 </main>
-
-<script src="/home/scrollcraft-031.js"></script>
-<script>
-(function () {
-  var sc = ScrollCraft.mount(document);
-  window.__sc = sc;
-  var W = sc.worlds[0];
-  var reduced = matchMedia('(prefers-reduced-motion: reduce)');
-
-  // The spacer is sized at mount; re-measure once the window and fonts settle.
-  function relayout() { dispatchEvent(new Event('resize')); }
-  addEventListener('load', relayout);
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(relayout);
-
-  // Forge map: current station, stamped stations, and the burnt route line.
-  var map = document.querySelector('.map');
-  var items = map.querySelectorAll('li');
-
-  function update(index) {
-    for (var i = 0; i < items.length; i++) {
-      items[i].setAttribute('aria-current', String(i === index));
-      if (i < index) items[i].classList.add('is-passed');
-    }
-  }
-  // Two stations share the Librarian leg, so the map follows the scroll
-  // fraction rather than the engine's leg index.
-  var froms = Array.prototype.map.call(items, function (li) { return +li.getAttribute('data-from'); });
-  var current = 0;
-
-  var scrims = Array.prototype.map.call(document.querySelectorAll('[data-scrim-for]'), function (el) {
-    return { el: el, copy: document.getElementById(el.getAttribute('data-scrim-for')), o: -1 };
-  });
-
-  (function route() {
-    for (var j = 0; j < scrims.length; j++) {
-      // The engine writes each copy block's opacity inline, so read it there;
-      // getComputedStyle here forced a style recalc on every frame.
-      var o = +(parseFloat(scrims[j].copy.style.opacity) || 0).toFixed(3);
-      if (o !== scrims[j].o) { scrims[j].o = o; scrims[j].el.style.opacity = o; }
-    }
-    var t = Math.max(0, Math.min(1, (scrollY - W.top) / Math.max(innerHeight, 1) / W.total));
-    map.style.setProperty('--route', (t * 100).toFixed(2) + '%');
-    var at = 0;
-    for (var f = 0; f < froms.length; f++) if (t >= froms[f]) at = f;
-    if (at !== current) { current = at; update(at); }
-    requestAnimationFrame(route);
-  })();
-
-  // Clicking a station flies the camera there.
-  for (var i = 0; i < items.length; i++) {
-    items[i].querySelector('button').addEventListener('click', function (e) {
-      // Land inside the station's copy window, not at the leg boundary.
-      var at = +e.currentTarget.parentNode.getAttribute('data-at');
-      var y = W.top + at * W.total * innerHeight;
-      scrollTo({ top: y, behavior: reduced.matches ? 'instant' : 'smooth' });
-    });
-  }
-  update(0);
-
-  // Idle drift and the guided tour both move the page by scrolling it, so the
-  // film, copy and map behave exactly as they do under the reader's own hand.
-  // Any input from the reader ends either one immediately.
-  var trackPx = function (f) { return W.top + f * W.total * innerHeight; };
-  var mode = null, raf = 0, idleTimer = 0, userMoved = false, paused = false;
-  var pauseBtn = document.querySelector('[data-tour-stop]');
-
-  function setPaused(p) {
-    paused = p;
-    document.body.classList.toggle('is-paused', p);
-    pauseBtn.setAttribute('aria-pressed', String(p));
-    pauseBtn.querySelector('span').textContent = p ? 'Resume' : 'Pause';
-  }
-  function stop() {
-    mode = null; cancelAnimationFrame(raf); clearTimeout(beatTimer);
-    document.body.classList.remove('is-touring');
-    setPaused(false);
-  }
-  function onInput(e) {
-    // The press that starts the tour must not cancel it; a wheel or touch
-    // over the same button still means the reader wants control back.
-    var onButton = e && e.target && e.target.closest && e.target.closest('[data-tour], [data-tour-stop]');
-    if (onButton && (e.type === 'pointerdown' || e.type === 'keydown')) return;
-    userMoved = true; clearTimeout(idleTimer);
-    if (mode) stop();
-  }
-  ['wheel', 'touchstart', 'keydown', 'pointerdown'].forEach(function (t) {
-    addEventListener(t, onInput, { passive: true });
-  });
-
-  // After 3 s untouched at the top, the camera creeps toward the fire.
-  function drift() {
-    if (userMoved || reduced.matches || scrollY > 4) return;
-    mode = 'drift';
-    var limit = trackPx(0.35 * W.segs[0].w / W.total), last = performance.now();
-    (function step(now) {
-      if (mode !== 'drift') return;
-      var y = Math.min(limit, scrollY + (now - last) * 0.03);
-      last = now;
-      scrollTo({ top: y, behavior: 'instant' });
-      if (y < limit) raf = requestAnimationFrame(step); else stop();
-    })(last);
-  }
-  idleTimer = setTimeout(drift, 3000);
-
-  // The tour glides station to station; ms is the glide time per screen of
-  // scroll, beat a short settle on each copy block so a pause lands on it.
-  var stops = [
-    { at: 0.22, ms: 2500, beat: 0 },
-    { at: 0.378, ms: 3670, beat: 800 },
-    { at: 0.534, ms: 3670, beat: 800 },
-    { at: 0.644, ms: 3670, beat: 800 },
-    { at: 0.769, ms: 3670, beat: 800 },
-    { at: 0.852, ms: 3670, beat: 800 },
-    { at: 0.986, ms: 2500, beat: 0 }
-  ];
-  var beatTimer = 0;
-  function glide(from, to, ms, done) {
-    var elapsed = 0, last = performance.now();
-    (function step(now) {
-      if (mode !== 'tour') return;
-      if (!paused) elapsed += now - last;
-      last = now;
-      if (paused) { raf = requestAnimationFrame(step); return; }
-      var k = Math.min(1, elapsed / ms);
-      var e = k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
-      scrollTo({ top: from + (to - from) * e, behavior: 'instant' });
-      if (k < 1) raf = requestAnimationFrame(step); else done();
-    })(last);
-  }
-  function tour() {
-    stop(); mode = 'tour'; userMoved = true; clearTimeout(idleTimer);
-    document.body.classList.add('is-touring');
-    var i = 0;
-    (function next() {
-      if (mode !== 'tour') return;
-      if (i >= stops.length) return stop();
-      var st = stops[i++], to = trackPx(st.at), from = scrollY;
-      var ms = Math.max(700, Math.abs(to - from) / innerHeight * st.ms);
-      glide(from, to, ms, function () { beatTimer = setTimeout(next, st.beat); });
-    })();
-  }
-  document.querySelectorAll('[data-tour]').forEach(function (b) {
-    b.addEventListener('click', function () {
-      if (b.hasAttribute('data-tour-replay')) scrollTo({ top: 0, behavior: 'instant' });
-      tour();
-    });
-  });
-  pauseBtn.addEventListener('click', function () { setPaused(!paused); });
-})();
-</script>
+<footer class="shell"><a class="brand" href="#home"><svg><use href="#fire"/></svg>Fireside Labs</a><div class="footer-links"><a href="/work">Work</a><a href="/services">Services</a><a href="/research">Research</a><a href="/benchmarks">Benchmarks</a><a href="/about">About</a><a href="/contact">Contact</a></div><a href="#home" class="link">Back to top <svg><use href="#down"/></svg></a></footer>
+<script type="module" src="/src/home/page.js"></script>
 </body>
 </html>

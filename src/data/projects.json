@@ -1,0 +1,248 @@
+[
+  {
+    "id": "models",
+    "icon": "models",
+    "key": "Modeling",
+    "short": "Models",
+    "name": "Statistical models",
+    "examples": [
+      {
+        "label": "Marketing mix",
+        "name": "Marketing mix",
+        "action": "Could the same ad budget bring in more orders?",
+        "result": "Drag the slider to try a different split.",
+        "alt": "Change the share of the budget going to search. The rest goes to social. Two sample response curves estimate orders as spending changes.",
+        "headline": "Where does the next dollar do more?",
+        "problem": "A team has $100,000 to spend next month. Its current plan puts $80,000 into search and $20,000 into paid social. The team wants to know whether moving some money would bring in more orders.",
+        "method": "Marketing mix modeling (MMM) uses past sales and channel spend to estimate how each channel contributes to sales. We account for factors like promotions and seasonality, and for ads that keep working after they run.",
+        "detail": "In this example, search levels off sooner than social. Moving some of the search budget to social can bring in more orders. In practice, we’d test that prediction before changing the budget.",
+        "note": "This example uses fictional figures. For a client, we fit the model to their data and show how uncertain each estimate is."
+      },
+      {
+        "label": "No-shows",
+        "name": "No-show risk",
+        "action": "Which appointments need a confirmation call?",
+        "result": "Confirm the 9:30 appointment first.",
+        "alt": "Three appointment slots are ranked by estimated no-show risk. The team confirms a booking, learns the slot is free and offers it to the waitlist.",
+        "headline": "Give the team time to fill an opening.",
+        "problem": "A late cancellation can leave an appointment empty. Asking staff to call everyone takes time away from the people already there.",
+        "method": "A propensity model learns patterns in past bookings and attendance. It estimates the chance of a missed visit for each upcoming appointment, so staff can prioritize confirmation calls.",
+        "detail": "If someone cancels, the team can offer the opening to the waitlist. We can test whether that process fills more slots and how many calls it takes.",
+        "note": "The times and probabilities are sample data. A risk score helps prioritize outreach. Only a confirmed cancellation frees the slot."
+      },
+      {
+        "label": "Forecasting",
+        "name": "Demand forecast",
+        "action": "When will the team need an extra shift?",
+        "result": "Plan staffing before the rush.",
+        "alt": "A week of forecast demand is compared with daily capacity. Days above the capacity line are flagged for extra coverage.",
+        "headline": "See the busy days before the schedule is set.",
+        "problem": "A manager writes next week’s schedule on Friday. A weekly average can hide a rush on Tuesday and a quiet morning on Thursday.",
+        "method": "We use past order volumes, recurring patterns and known events to forecast demand for each shift. We test the forecast on weeks the model hasn’t seen.",
+        "detail": "A manager can compare the forecast with the number of orders the scheduled team can handle. When the two are close, the range of plausible demand helps the manager decide how much backup to arrange.",
+        "note": "This is a fictional week of orders. The dashed line represents the capacity of the scheduled team."
+      }
+    ]
+  },
+  {
+    "id": "calls",
+    "icon": "bars",
+    "key": "Call review",
+    "short": "Calls",
+    "name": "CallPulse",
+    "feature": "How a surgery group cut time spent reviewing calls",
+    "action": "AI flags calls that need a manager’s review.",
+    "result": "80% less time auditing calls",
+    "alt": "Recorded calls travel through an automated review. A call with no agreed next step goes to a manager. The others pass.",
+    "problem": "A national surgery group needed to check consultation calls against its sales and service standards. Managers were spending hours listening for moments that needed coaching.",
+    "method": "CallPulse reviews the calls daily on the group’s own hardware. For example, if a patient asks about scheduling and the call ends without a next step, a manager can go straight to that exchange.",
+    "detail": "The group also left 80% fewer leads uncalled and avoided $120,000 in annual platform fees."
+  },
+  {
+    "id": "follow",
+    "icon": "follow",
+    "key": "Follow-up",
+    "short": "CRM",
+    "name": "CRM follow-up",
+    "action": "Each rep thought the other had called. Neither had.",
+    "result": "AI flags overdue callbacks in the CRM",
+    "alt": "A prospect asks for a Friday call. The system checks the history and flags a missing callback. A logged callback clears the alert.",
+    "problem": "A prospect asks for a call on Friday. Two colleagues read the message. Each assumes the other will handle it. Friday passes without a call.",
+    "method": "We fine-tuned an open-source model to read conversations alongside each prospect’s sales history. It checks when someone promised to follow up and whether anyone has done it.",
+    "detail": "The sales team can see which follow-ups are overdue while there’s still time to reach the prospect."
+  },
+  {
+    "id": "search",
+    "icon": "lens",
+    "key": "Image search",
+    "short": "Search",
+    "name": "Librarian",
+    "feature": "Finding photos approved for sharing in a library of 3 million",
+    "action": "AI finds similar photos and checks consent.",
+    "result": "Search over 3 million photos by example",
+    "alt": "A reference image is compared with the archive. Similar examples must clear sharing checks before they can be shown.",
+    "problem": "A team had millions of photos and a question that was hard to answer with keywords. Which past cases looked like the photo a prospect had just shown them?",
+    "method": "We built Librarian to search by visual similarity. Before a prospect sees a result, the system checks consent and face blurring.",
+    "detail": "Librarian sorted images by body area with 94% accuracy and by camera angle with 98% accuracy.",
+    "note": "The kitchens, part numbers and repair estimates are fictional examples. The results above come from the client’s photo archive.",
+    "examples": [
+      {
+        "label": "Kitchens",
+        "action": "“Have you built a kitchen like this?”",
+        "result": "Send the homeowner two approved examples.",
+        "alt": "A homeowner shares a kitchen photo. A remodeler searches past projects and finds two similar kitchens approved for sharing.",
+        "stages": [
+          "Inspiration photo",
+          "Search past projects",
+          "Approved to share"
+        ],
+        "shortStages": [
+          "Their photo",
+          "Past jobs",
+          "Shareable"
+        ]
+      },
+      {
+        "label": "Parts",
+        "action": "“The label wore off. Which pump is this?”",
+        "result": "Give the technician a shortlist to check.",
+        "alt": "A pump photo narrows a parts catalog to two candidates, P-240 and P-260. The technician checks specifications before ordering.",
+        "stages": [
+          "Field photo",
+          "Search the parts catalog",
+          "Check these models"
+        ],
+        "shortStages": [
+          "Field photo",
+          "Catalog",
+          "Shortlist"
+        ],
+        "records": [
+          "P-240",
+          "P-260"
+        ]
+      },
+      {
+        "label": "Auto repair",
+        "action": "“What did we quote for a dent like this?”",
+        "result": "Check past estimates before quoting a repair.",
+        "alt": "A shop searches old jobs with a photo of a dent. Two similar repairs had estimates of $780 and $940. These examples are fictional.",
+        "stages": [
+          "New damage",
+          "Search repair records",
+          "Past estimates"
+        ],
+        "shortStages": [
+          "New dent",
+          "Past jobs",
+          "Estimates"
+        ],
+        "records": [
+          "$780",
+          "$940"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pair",
+    "icon": "pair",
+    "key": "Photo pairs",
+    "short": "Pairing",
+    "name": "Studio",
+    "action": "AI aligns before-and-after photos for comparison.",
+    "result": "Matched pairs in under a minute",
+    "alt": "Different sizes, lighting and framing make two photos hard to compare. The system centers and scales them to match.",
+    "problem": "Two patient photos can look very different just because the subject stood closer to the camera. Editors had to sort every folder, match the shots and correct the framing by hand.",
+    "method": "Studio matches each patient’s before-and-after shots on site, then adjusts framing and lighting so the team can compare them fairly.",
+    "detail": "The team gets layered Photoshop files ready for review. Patient images stay on site.",
+    "note": "These generated images illustrate the comparison. Neither pair shows a client or a documented treatment outcome.",
+    "examples": [
+      {
+        "label": "Physical therapy",
+        "action": "How far could he lift his arm at each visit?",
+        "result": "Compare movement at the same scale.",
+        "alt": "In two illustrative photos, a man holds his arm out and then raises it overhead. Matching the framing lets a therapist compare two visits.",
+        "stages": [
+          "Different camera distances",
+          "Align shoulders",
+          "Visit one and visit two"
+        ],
+        "shortStages": [
+          "Visit one",
+          "Visit two"
+        ]
+      },
+      {
+        "label": "Renovation",
+        "action": "“Can you show me what the crew changed?”",
+        "result": "Line up progress photos for the owner.",
+        "alt": "Before and after photos of a house line up at the front door. The owner can compare the old exterior with the new siding and landscaping.",
+        "stages": [
+          "Job site photos",
+          "Align the doorway",
+          "Before and after"
+        ],
+        "shortStages": [
+          "Before",
+          "After"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "video",
+    "icon": "play",
+    "key": "Video ads",
+    "short": "Video",
+    "name": "Creator",
+    "action": "One storyboard becomes two finished video ads.",
+    "result": "Two ad formats in about two minutes",
+    "alt": "Shots on a timeline feed two different crops. The subject stays in frame in the feed and story versions.",
+    "problem": "An ad editor had to produce both feed and vertical versions of each campaign, then check that important details stayed visible in both crops.",
+    "method": "Creator assembles the storyboard and source assets into two video ads, one for a 4:5 feed placement and another for a 9:16 story.",
+    "detail": "The team receives both cuts along with a contact sheet and a quality report.",
+    "note": "The hotel, gym and hiring campaigns are illustrative. The turnaround time above comes from the client project.",
+    "examples": [
+      {
+        "label": "Hotel",
+        "action": "Turn a hotel’s photos into a weekend offer.",
+        "result": "One offer, ready for feeds and stories.",
+        "alt": "Pool, room and terrace photos become two versions of a weekend booking ad, cropped for feeds and stories.",
+        "copy": [
+          "Escape",
+          "Two nights",
+          "By the sea"
+        ],
+        "cta": "Book a room",
+        "subject": "Hotel photos"
+      },
+      {
+        "label": "Fitness",
+        "action": "Bring new members in for a free class.",
+        "result": "Turn training footage into sign-up ads.",
+        "alt": "A gym turns scenes of an athlete training with a coach into two ads inviting new members to book a class.",
+        "copy": [
+          "FIRST",
+          "CLASS",
+          "FREE"
+        ],
+        "cta": "Try a class",
+        "subject": "Training footage"
+      },
+      {
+        "label": "Hiring",
+        "action": "Recruit apprentices with paid training.",
+        "result": "Turn job site footage into recruiting ads.",
+        "alt": "An employer turns job site footage into two recruiting ads that invite skilled tradespeople to apply.",
+        "copy": [
+          "LEARN",
+          "EARN",
+          "JOIN US"
+        ],
+        "cta": "Apply now",
+        "subject": "Job site footage"
+      }
+    ]
+  }
+]

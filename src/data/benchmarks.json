@@ -1,0 +1,163 @@
+[
+  {
+    "name": "Claude Opus 4.7",
+    "provider": "Anthropic",
+    "strict": 87,
+    "questions": 11,
+    "latency": 3150
+  },
+  {
+    "name": "Claude Haiku 4.5",
+    "provider": "Anthropic",
+    "strict": 78,
+    "questions": 20,
+    "latency": 1264
+  },
+  {
+    "name": "Gemini 3.0 Pro",
+    "provider": "Google",
+    "strict": 93,
+    "questions": 4,
+    "latency": 4240
+  },
+  {
+    "name": "Gemma 4 E2B Q6_K",
+    "provider": "Local",
+    "strict": 87,
+    "questions": 10,
+    "latency": 2294
+  },
+  {
+    "name": "Gemma 4 E2B BF16",
+    "provider": "Local",
+    "strict": 87,
+    "questions": 10,
+    "latency": 2397
+  },
+  {
+    "name": "Gemma 4 31B-it",
+    "provider": "Local",
+    "strict": 95,
+    "questions": 1,
+    "latency": 2940
+  },
+  {
+    "name": "Gemini 3.1 Pro",
+    "provider": "Google",
+    "strict": 93,
+    "questions": 3,
+    "latency": 4898
+  },
+  {
+    "name": "Claude Sonnet 4.6",
+    "provider": "Anthropic",
+    "strict": 89,
+    "questions": 7,
+    "latency": 2413
+  },
+  {
+    "name": "Gemma 4 E4B Q6_K",
+    "provider": "Local",
+    "strict": 72,
+    "questions": 24,
+    "latency": 2340
+  },
+  {
+    "name": "Qwen3.6-27B-dense",
+    "provider": "Local",
+    "strict": 92,
+    "questions": 3,
+    "latency": 3368
+  },
+  {
+    "name": "GPT-5.5",
+    "provider": "OpenAI",
+    "strict": 88,
+    "questions": 6,
+    "latency": 2341
+  },
+  {
+    "name": "Gemma 4 27B MoE",
+    "provider": "Local",
+    "strict": 92,
+    "questions": 1,
+    "latency": 2450
+  },
+  {
+    "name": "Gemini 3.1 Flash-Lite",
+    "provider": "Google",
+    "strict": 92,
+    "questions": 1,
+    "latency": 790
+  },
+  {
+    "name": "Gemini 3.5 Flash†",
+    "provider": "Google",
+    "strict": 89,
+    "questions": 2,
+    "latency": 2300
+  },
+  {
+    "name": "GPT-5.5-pro",
+    "provider": "OpenAI",
+    "strict": 88,
+    "questions": 3,
+    "latency": 25062
+  },
+  {
+    "name": "Qwen3.6-35B-A3B",
+    "provider": "Local",
+    "strict": 86,
+    "questions": 4,
+    "latency": 24541
+  },
+  {
+    "name": "Gemini 3.0 Flash",
+    "provider": "Google",
+    "strict": 86,
+    "questions": 4,
+    "latency": 2464
+  },
+  {
+    "name": "Gemini 2.5 Flash",
+    "provider": "Google",
+    "strict": 80,
+    "questions": 10,
+    "latency": 1174
+  },
+  {
+    "name": "GPT-5",
+    "provider": "OpenAI",
+    "strict": 70,
+    "questions": 17,
+    "latency": 10267
+  },
+  {
+    "name": "Gemini 2.5 Flash-Lite",
+    "provider": "Google",
+    "strict": 75,
+    "questions": 10,
+    "latency": 3411
+  },
+  {
+    "name": "Qwen3-30B-A3B",
+    "provider": "Local",
+    "strict": 79,
+    "questions": 4,
+    "latency": 2308
+  },
+  {
+    "name": "GPT-5 mini",
+    "provider": "OpenAI",
+    "strict": 57,
+    "questions": 24,
+    "latency": 5413
+  },
+  {
+    "name": "GPT-5 nano",
+    "provider": "OpenAI",
+    "strict": 59,
+    "questions": 21,
+    "latency": 6666
+  }
+]
